@@ -5,9 +5,3 @@ The easiest way to run this workflow on such a cluster is to edit the `account` 
 ```bash
 snakemake --configfile myconfig.yaml --profile slurm -j 10
 ```
-
-To use nodes with more memory you can make use of the `config/cluster-largemem.yaml` file by supplying `--cluster-config config/cluster-largemem.yaml`:
-
-```bash
-snakemake --configfile myconfig.yaml --profile slurm --cluster-config config/cluster-largemem.yaml -j 10
-```
